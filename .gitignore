@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Run outputs, checkpoints and weights (large; never committed)
+runs/
+outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+*.pt
+
+# Secrets
+.env
